@@ -93,3 +93,8 @@ If you'd like to submit an entirely new color or icon theme, take a look at the 
 [psgallery]:            https://www.powershellgallery.com/packages/terminal-icons
 [license-badge]:        https://img.shields.io/github/license/poshbotio/poshbot.svg
 [license]:              https://www.powershellgallery.com/packages/poshbot
+
+## See also
+
+PowerShell module authors: [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension) obfuscates `.ps1` from the editor ([Marketplace](https://marketplace.visualstudio.com/items?itemName=PELock.powershell-pro-obfuscator)).
+
